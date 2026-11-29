@@ -1571,6 +1571,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Maths, CS & AI Compendium](https://github.com/HenryNdubuaku/maths-cs-ai-compendium) - An open, unconventional textbook covering mathematics, computer science, and artificial intelligence from the ground up. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/HenryNdubuaku/maths-cs-ai-compendium?style=social)
 - [Projects to Land an AI Job](https://github.com/landedjobs/projects-to-land-an-ai-job) - 12 in-depth AI engineering project briefs with staged milestones, evals, and deploy steps. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/landedjobs/projects-to-land-an-ai-job?style=social)
 - [r/LocalLLaMA](https://www.reddit.com/r/LocalLLaMA) - Go-to subreddit for local/open-source LLM topics.
+- [Tiny ML Lab](https://github.com/RishabhPande/tiny-ml-lab) - NumPy-only ML workbooks with reference implementations, numerical tests and deliberately failing examples for studying algorithm limits. ![GitHub stars](https://img.shields.io/github/stars/RishabhPande/tiny-ml-lab?style=social)
 
 #### Courses & Interactive Playgrounds
 
