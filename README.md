@@ -742,6 +742,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Graphiti](https://github.com/getzep/graphiti) - Build real-time temporal knowledge graphs for AI agents. Tracks how facts change over time with provenance to source data. Supports prescribed and learned ontology for evolving real-world data. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/getzep/graphiti?style=social)
 - [Semantica](https://github.com/semantica-agi/semantica) - Graph-native infrastructure for context management, bi-temporal knowledge graphs, GraphRAG document chunking, and explainable AI reasoning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/semantica-agi/semantica?style=social)
 - [Code-Graph-RAG](https://github.com/vitali87/code-graph-rag) - Multi-language codebase RAG framework using Tree-sitter and Memgraph knowledge graphs to query, edit, and optimize codebases with AI. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/vitali87/code-graph-rag?style=social)
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - INT8 ONNX model and Python/Java 17+ runners extracting typed entities, directional relations, and W3C Schema.org JSON-LD graphs with character-level provenance on CPU. Apache-2.0 licensed.
 
 #### Web Data Ingestion
 
