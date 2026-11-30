@@ -1072,6 +1072,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [JevOss](https://github.com/mertkayacs/jevoss) - Test suite for decision-model servers that implement the Jev API, reporting accuracy and probability calibration and probing prompt injection, option-order sensitivity, irrelevant padding and repeated-call consistency. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/mertkayacs/jevoss?style=social)
 - [Solo R Benchmark Harness](https://github.com/O-word/solo-r-benchmark-harness) - Harness that runs the SoloRoleplayer app headless against a local model server and scores roleplay replies for personality lock, head-hopping, repetition and hard-rule adherence. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/O-word/solo-r-benchmark-harness?style=social)
 - [lane_lint](https://github.com/O-word/lane-lint) - Dependency-free checker that flags head-hopping (writing the other character's words, actions or feelings) in roleplay text. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/O-word/lane-lint?style=social)
+- [EvalShift](https://github.com/evalshift/evalshift-cli) - Regression testing for AI agents across model changes: replays captured runs on the current and a candidate model, scores tool calls and outputs, and reports regressions with paired significance tests. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/evalshift/evalshift-cli?style=social)
 
 #### High-quality Open Datasets & Data Tools
 
