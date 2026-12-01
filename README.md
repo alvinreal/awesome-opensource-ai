@@ -832,6 +832,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Vidfiddle](https://github.com/zellerhaus/vidfiddle) - Self-hosted pipeline that turns RSS feed posts into narrated vertical videos with AI-drawn scenes, word-timed captions and a review queue before scheduling. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zellerhaus/vidfiddle?style=social)
 
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server, so AI agents such as Claude Code, Codex or Cursor and people edit the same non-destructive multi-track timeline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=social)
+- [ultrafast](https://github.com/ultrafastmov/ultrafast) - GPU video engine built for AI agents to drive through its MCP server and skill: a video is a JSON document of footage, text, shapes, captions, charts and 3D that the agent checks, previews as frames and exports to MP4, WebM, ProRes or GIF. Dual MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ultrafastmov/ultrafast?style=social)
 
 #### Audio / Music / Voice Generation
 
