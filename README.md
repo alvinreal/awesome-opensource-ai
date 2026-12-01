@@ -467,6 +467,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Station](https://github.com/dualverse-ai/station) - Open-source multi-agent research environment where agents run experiments, discuss ideas, and build a shared scientific literature. ![GitHub stars](https://img.shields.io/github/stars/dualverse-ai/station?style=social)
 - [Kodema](https://github.com/optimiware/kodema) - API-first, multi-tenant software factory in Go that orchestrates container pipelines, coding agents (native or external harnesses like Claude Code and OpenCode), and role-inbox human approval gates over REST and MCP, with an upstream model gateway, envelope-encrypted secrets, and gitolite-style Git access rules. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/optimiware/kodema?style=social)
 
+- [AppuBot](https://github.com/sarthakguptadev/AppuBot) - Desktop team of AI bots, each with its own job, memory, and skills, that hand tasks to each other in team rooms and work in local apps and files, running Claude Code, Codex, Cursor, Grok, GitHub Copilot, or OpenCode over the Agent Client Protocol. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/sarthakguptadev/AppuBot?style=social)
+
 #### Agent Protocols & Standards
 
 - [Agent Gateway](https://github.com/agentgateway/agentgateway) - Next-generation proxy and routing layer for AI agents and MCP servers, with Kubernetes-native transport, protocol interoperability, and service-mesh-style isolation for reliable agent infrastructure. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/agentgateway/agentgateway?style=social)
