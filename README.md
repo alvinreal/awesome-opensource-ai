@@ -511,6 +511,8 @@ Good entries should have a clear reason to exist. They should help people build,
 - [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) - Embedded, AST-aware code search CLI and MCP server that chunks a repository with tree-sitter grammars, embeds it into a local SQLite index, and re-indexes only the files that changed, for coding agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/cocoindex-io/cocoindex-code?style=social)
 - [MemoSync](https://github.com/SLEEPYBQ/MemoSync) - Local workbench for Claude Code, Codex, Pi and OpenCode that puts agent memory under user review: it proposes memory changes for approval, lets you pick what each turn uses, shows citations in replies, and checks afterwards which memories were followed. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/SLEEPYBQ/MemoSync?style=social)
 
+- [Lightkeeper](https://github.com/Light5566/claude-lightkeeper) - MIT-licensed plugin for Claude Code, Hermes Agent, and Codex that keeps a Markdown map of a codebase outside the repo and uses agent hooks so the agent reads the note that owns a file before editing it. ![GitHub stars](https://img.shields.io/github/stars/Light5566/claude-lightkeeper?style=social)
+
 #### Autonomous Coding Agents
 
 - [BitFun](https://github.com/GCWing/BitFun) - Open-source coding agent with a Rust runtime, desktop and CLI interfaces, self-hosted remote access, and support for custom tools and skills. ![GitHub stars](https://img.shields.io/github/stars/GCWing/BitFun?style=social)
