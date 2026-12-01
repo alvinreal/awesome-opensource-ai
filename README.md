@@ -1527,6 +1527,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [pohunek](https://github.com/zajca/pohunek) - Per-machine Rust daemon that keeps Codex, Claude Code, and Hermes Agent sessions alive across disconnects, shows whether each is working, blocked, or idle, and has a JSON CLI so agents can drive other sessions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zajca/pohunek?style=social)
 - [Skillporter](https://github.com/Shanmukh-l33t/skillporter) - Package manager for AI agent skills: installs, security-scans, pins and rolls back `SKILL.md` bundles across 19 coding-agent harnesses (Claude Code, Codex, Cursor, Windsurf, Copilot, Gemini CLI, Goose, OpenHands), with a deterministic `skillporter.lock`, a CLI and a read-only-by-default MCP server. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Shanmukh-l33t/skillporter?style=social)
 - [Ruly](https://github.com/patrickclery/ruly) - Ruby CLI that compiles task-scoped recipes of rules, skills, commands and subagents from one shared rules repository into Claude Code configuration files. ![GitHub stars](https://img.shields.io/github/stars/patrickclery/ruly?style=social)
+- [Muxflow](https://github.com/gal064/muxflow) - Remote-first tmux IDE for coding agents, with agent notifications on desktop and phone, voice replies, screenshot paste over SSH, multi-host support, ports, files, and Git. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/gal064/muxflow?style=social)
 
 #### SDKs & API Development Tools
 
