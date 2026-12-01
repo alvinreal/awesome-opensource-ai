@@ -1334,6 +1334,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SourceWeft](https://github.com/SourceWeft/SourceWeft) - Self-hostable AI workstation combining multi-agent chat, agent skills, an MCP client, sandboxed execution, and a cited RAG knowledge base, with web and desktop clients. Apache-2.0 licensed (enterprise/ directory excluded). ![GitHub stars](https://img.shields.io/github/stars/SourceWeft/SourceWeft?style=social)
 - [PipesHub](https://github.com/pipeshub-ai/pipeshub-ai) - Self-hosted enterprise AI search and agent platform with permission-aware retrieval and cited answers across 30+ workplace connectors, plus an MCP server for coding agents. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/pipeshub-ai/pipeshub-ai?style=social)
 - [Trina AX](https://github.com/trina-app/trina-ax) - Self-hosted team workspace that runs Claude Code and Codex on shared company files, team skills, and MCP tools, with every file the AI opens checked against the asking person's folder permissions. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/trina-app/trina-ax?style=social)
+- [Alook](https://github.com/alookai/alook) - Local-first group chat where people and local coding agents collaborate in shared rooms. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alookai/alook?style=social)
 
 #### Desktop & Mobile AI Apps
 
