@@ -407,6 +407,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CUGA](https://github.com/cuga-project/cuga-agent) - IBM Research generalist agent harness built on LangGraph that runs tasks over APIs (OpenAPI, MCP, LangChain tools) and the web, with configurable policies and human-in-the-loop tool approval. ![GitHub stars](https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social)
 - [Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk) - Message-first TypeScript agent runtime with planning, sub-agents, human-in-the-loop tool approvals, MCP tools, and OpenTelemetry tracing, calling OpenAI, Anthropic, Azure, Bedrock, Vertex, and OpenAI-compatible providers directly without LangChain. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/agent-sdk?style=social)
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent SDK for Python, Node.js and Rust that runs each agent's commands and file tools inside its own Linux microVM, with optional host GPU access through Vulkan. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/brekkylab/ailoy?style=social)
+- [Extremely Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Self-hosted AI agent platform with scheduled agents, tools and human approval. ![GitHub stars](https://img.shields.io/github/stars/maxkxd/extremely-autonomous-agents?style=social)
 
 #### Multi-Agent Orchestration
 
