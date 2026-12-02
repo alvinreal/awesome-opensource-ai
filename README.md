@@ -1383,6 +1383,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [OpenSubs](https://github.com/open-subs/opensubs) - Subtitle generator that runs Whisper on-device in the browser, as a desktop app or as a browser extension for live subtitles, with SRT/VTT/ASS export, optional translation and burn-in. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/open-subs/opensubs?style=social)
 
 - [JoeBro](https://github.com/joexk1/JoeBro) - Local-first workspace that runs Claude Code, Codex and OpenCode sessions as live chats beside your own Ollama, LM Studio or API-key models, with shared memory over MCP, no account and no telemetry. Native on macOS (SwiftUI) and, as [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop), on Windows and Linux (Rust). GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=social)
+- [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Cross-platform desktop AI coworker workspace for Windows and macOS with a built-in browser, permission-based desktop automation, an approvals inbox before external actions, and support for Claude, Codex, Google Antigravity, or bundled OpenCode free models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
 
 #### Agent & Voice Infrastructure
 
