@@ -6,15 +6,23 @@ Awesome Open Source AI is a curated list of open-source projects for people buil
 
 ---
 
-## Curation Philosophy
+## Eligibility requirements
 
-Projects do not need a minimum number of GitHub stars to be included. Stars can be useful context, but they are only one signal. A smaller project may belong here if it is useful, well-maintained, technically interesting, clearly documented, or important to a specific part of the AI ecosystem.
+Software projects must meet all four requirements before approval:
+
+1. **Open-source license.** An OSI-approved license must cover the code being submitted. Link to the license for that code.
+2. **At least 30 days of public availability.** Link to a usable release, published package, or runnable commit that has been public for at least 30 days.
+3. **Evidence of adoption.** The canonical repository has at least 25 GitHub stars, or there is at least one verifiable downstream use by someone outside the project. Link to the independent dependency, integration, or documented use if relying on that route.
+4. **Currently usable.** The source repository is public and unarchived, with documented instructions to install or run the project.
+
+Maintainers apply the same requirements to existing software entries in batches. Learning resources, datasets, and papers without an accompanying software submission follow the category guidance.
+
+## Curation Philosophy
 
 Good entries should have a clear reason to exist. They should help people build, study, run, evaluate, or understand AI systems.
 
 Prefer projects with:
 
-- Open-source licenses
 - Working code or usable artifacts
 - Clear documentation or examples
 - Active maintenance or obvious ongoing relevance
@@ -56,7 +64,7 @@ Before submitting a project:
 1. Check for duplicates in `README.md`.
 2. Choose the most specific category and subsection.
 3. Confirm the project is meaningfully related to AI.
-4. Confirm the license is open source and easy to find.
+4. Confirm the project meets the [eligibility requirements](#eligibility-requirements).
 5. Write a factual one-sentence description.
 6. Avoid marketing claims unless they are concrete and verifiable.
 7. Run the validator locally:
@@ -95,28 +103,7 @@ Bad description:
 
 ## Pull Request Checklist
 
-Please include the following in your PR description:
-
-```md
-## Project
-
-- Name:
-- URL:
-- Category:
-
-## Why it belongs
-
-Briefly explain what the project helps people build, study, run, evaluate, or understand.
-
-## Quality signals
-
-- License:
-- Maintenance status:
-- Documentation/examples:
-- Distinction from similar projects:
-```
-
-GitHub stars may be mentioned as context, but they are not required.
+Use the [pull request template](.github/pull_request_template.md) and link to the evidence for each eligibility requirement. Explain what the project helps people do and how it differs from existing entries.
 
 ---
 
@@ -132,13 +119,13 @@ Each entry should be useful to someone browsing that category. Do not add projec
 
 Maintainers may:
 
-- Accept small or newer projects when they are useful, well-made, or technically interesting
+- Accept projects that meet the eligibility requirements and offer a distinct benefit to readers
 - Reject popular projects that are off-topic, shallow, abandoned, or mostly hype
 - Edit descriptions for accuracy and tone
 - Move entries between sections
 - Remove entries that become stale, misleading, or no longer useful
 
-Meeting the checklist guarantees consideration, not acceptance.
+Maintainers consider eligible projects for fit and usefulness.
 
 ---
 

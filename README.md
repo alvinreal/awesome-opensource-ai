@@ -48,7 +48,7 @@ Awesome Open Source AI is a curated list of open-source projects for people buil
 
 The goal is to help readers find useful models, libraries, tools, infrastructure, datasets, and learning resources without sorting through a directory dump.
 
-Projects do not need a minimum number of GitHub stars to be included. Stars can be useful context, but they are only one signal. A smaller project may belong here if it is useful, well-maintained, technically interesting, clearly documented, or important to a specific part of the AI ecosystem.
+Software projects must meet our [eligibility requirements](CONTRIBUTING.md#eligibility-requirements), which cover licensing, public availability, adoption, and usability.
 
 Good entries should have a clear reason to exist. They should help people build, study, run, evaluate, or understand AI systems.
 
@@ -1645,6 +1645,5 @@ Good entries should have a clear reason to exist. They should help people build,
 Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 - Only OSI-approved licenses
-- No minimum GitHub star requirement
 - Useful, relevant, well-documented projects with a clear reason to exist
 - Maintained current list, not a historical archive
