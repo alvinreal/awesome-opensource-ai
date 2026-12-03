@@ -1097,6 +1097,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [FineWeb / FineWeb-2 (Hugging Face)](https://huggingface.co/datasets/HuggingFaceFW/fineweb) - Curated 15T+ token web dataset for pre-training.
 - [OSWorld](https://github.com/xlang-ai/OSWorld) - Multimodal agent benchmark dataset. ![GitHub stars](https://img.shields.io/github/stars/xlang-ai/OSWorld?style=social)
 - [The Deploy Log](https://github.com/dotcomjack/the-deploy-log) - Open dataset of AI products, models and APIs that shipped and are available now, each dated and linked to the publisher's own page, in CSV and JSON under CC BY 4.0 with no login, refreshed daily from [deployedbyai.com/log](https://deployedbyai.com/log/). ![GitHub stars](https://img.shields.io/github/stars/dotcomjack/the-deploy-log?style=social)
+- [LLM Memory Requirements](https://github.com/DanielChernov7/llm-memory-requirements) - CSV of the VRAM and RAM that 11 Ollama models (Llama, Qwen, DeepSeek R1, Phi-4) need at 5 GGUF quantizations and 4K, 32K and 128K context, split into weights and KV cache, with the formula and a dependency-free Python script for other models. ![GitHub stars](https://img.shields.io/github/stars/DanielChernov7/llm-memory-requirements?style=social)
 
 ---
 
