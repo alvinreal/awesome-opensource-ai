@@ -407,6 +407,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [CUGA](https://github.com/cuga-project/cuga-agent) - IBM Research generalist agent harness built on LangGraph that runs tasks over APIs (OpenAPI, MCP, LangChain tools) and the web, with configurable policies and human-in-the-loop tool approval. ![GitHub stars](https://img.shields.io/github/stars/cuga-project/cuga-agent?style=social)
 - [Cognipeer Agent SDK](https://github.com/Cognipeer/agent-sdk) - Message-first TypeScript agent runtime with planning, sub-agents, human-in-the-loop tool approvals, MCP tools, and OpenTelemetry tracing, calling OpenAI, Anthropic, Azure, Bedrock, Vertex, and OpenAI-compatible providers directly without LangChain. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/Cognipeer/agent-sdk?style=social)
 - [Ailoy](https://github.com/brekkylab/ailoy) - Agent SDK for Python, Node.js and Rust that runs each agent's commands and file tools inside its own Linux microVM, with optional host GPU access through Vulkan. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/brekkylab/ailoy?style=social)
+- [Extremely Autonomous Agents](https://github.com/maxkxd/extremely-autonomous-agents) - Self-hosted AI agent platform with scheduled agents, tools and human approval. ![GitHub stars](https://img.shields.io/github/stars/maxkxd/extremely-autonomous-agents?style=social)
 
 #### Multi-Agent Orchestration
 
@@ -750,6 +751,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Graphiti](https://github.com/getzep/graphiti) - Build real-time temporal knowledge graphs for AI agents. Tracks how facts change over time with provenance to source data. Supports prescribed and learned ontology for evolving real-world data. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/getzep/graphiti?style=social)
 - [Semantica](https://github.com/semantica-agi/semantica) - Graph-native infrastructure for context management, bi-temporal knowledge graphs, GraphRAG document chunking, and explainable AI reasoning. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/semantica-agi/semantica?style=social)
 - [Code-Graph-RAG](https://github.com/vitali87/code-graph-rag) - Multi-language codebase RAG framework using Tree-sitter and Memgraph knowledge graphs to query, edit, and optimize codebases with AI. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/vitali87/code-graph-rag?style=social)
+- [gliner-neuro-symbolic-extractor](https://huggingface.co/ypipe/gliner-neuro-symbolic-extractor) - INT8 ONNX model and Python/Java 17+ runners extracting typed entities, directional relations, and W3C Schema.org JSON-LD graphs with character-level provenance on CPU. Apache-2.0 licensed.
 
 #### Web Data Ingestion
 
@@ -813,6 +815,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 - [Deep-Live-Cam](https://github.com/hacksider/Deep-Live-Cam) - Real-time face swap and one-click video deepfake with only a single image. High-quality face swapping for live video streaming and content creation. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/hacksider/Deep-Live-Cam?style=social)
 - [Faceswap](https://github.com/deepfakes/faceswap) - Open-source deep learning software for recognizing and swapping faces in pictures and videos. GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/deepfakes/faceswap?style=social)
+- [Swapjutsu](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) - macOS app for swapping a character into a video, with on-device clip preparation (Vision, Core ML) and rendering through Wan 2.2 Animate on a local ComfyUI server or Seedance 2.5 via Comfy. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/jutsuhq/swapjutsu-seedance-character-swap?style=social)
 
 #### Portrait Animation
 
@@ -832,6 +835,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Vidfiddle](https://github.com/zellerhaus/vidfiddle) - Self-hosted pipeline that turns RSS feed posts into narrated vertical videos with AI-drawn scenes, word-timed captions and a review queue before scheduling. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/zellerhaus/vidfiddle?style=social)
 
 - [CutVoke](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor with a built-in MCP server, so AI agents such as Claude Code, Codex or Cursor and people edit the same non-destructive multi-track timeline. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/frankShan001/CutVoke?style=social)
+- [ultrafast](https://github.com/ultrafastmov/ultrafast) - GPU video engine built for AI agents to drive through its MCP server and skill: a video is a JSON document of footage, text, shapes, captions, charts and 3D that the agent checks, previews as frames and exports to MP4, WebM, ProRes or GIF. Dual MIT/Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ultrafastmov/ultrafast?style=social)
 
 #### Audio / Music / Voice Generation
 
@@ -989,6 +993,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Volcano](https://github.com/volcano-sh/volcano) - Cloud-native batch scheduling system for compute-intensive workloads. CNCF incubating project with gang scheduling, job dependency management, and topology-aware scheduling for AI/ML and deep learning. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/volcano-sh/volcano?style=social)
 - [Apache YuniKorn](https://github.com/apache/yunikorn-core) - Kubernetes resource scheduler for batch, data, and ML workloads. Provides hierarchical resource queues, multi-tenancy fairness, and gang scheduling for big data and machine learning applications. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/apache/yunikorn-core?style=social)
 - [Kueue](https://github.com/kubernetes-sigs/kueue) - Kubernetes-native job queueing system for batch, HPC, AI/ML, and similar applications. Cloud-native job queueing with resource flavor fungibility, fair sharing, cohorts, and preemption policies. Integrates with Kubeflow, Ray, and JobSet. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/kubernetes-sigs/kueue?style=social)
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source (Apache-2.0) control plane for AI agents that runs runtimes like Hermes and OpenClaw on your own Kubernetes cluster with Helm and records every conversation, tool call, log and cost. ![GitHub stars](https://img.shields.io/github/stars/aai-labs/agent-barn?style=social)
 
 #### Feature Engineering & Data Preparation
 
@@ -1060,6 +1065,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SWE-rebench (Nebius)](https://huggingface.co/datasets/nebius/SWE-rebench) - Continuously updated benchmark with 21,000+ real-world SWE tasks for evaluating agentic LLMs. Decontaminated, mined from GitHub.
 - [PinchBench](https://github.com/pinchbench/skill) - Benchmarking system for evaluating LLM models as OpenClaw coding agents. Built with Rust by the kilo.ai team. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pinchbench/skill?style=social)
 - [ImageBench V1](https://imagebench.ai/imagebench-v1) - Prompt-adherence leaderboard for text-to-image models. Same prompts run across 60+ frontier models (Flux 2 Max, Nano Banana Pro, Seedream V4, Reve 2.1, Imagen 4 Ultra, Qwen Image 2.0 Pro) and judged by a VLM panel. [Public methodology](https://imagebench.ai/imagebench-v1/methodology), [head-to-head compare pages](https://imagebench.ai/imagebench-v1/compare), and the full [prompt+judgment dataset on Hugging Face](https://huggingface.co/datasets/dh7/imagebench) (CC0).
+- [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - 904 games of a team word-association game played entirely by LLMs, with each clue's intended targets, stated reasoning and grade, every guess, and the win-probability curve. CC BY 4.0; live ratings and replays at [wordspies.com/arena](https://wordspies.com/arena).
 
 #### Evaluation Frameworks
 
@@ -1148,6 +1154,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Responsible AI Toolbox](https://github.com/microsoft/responsible-ai-toolbox) - Suite of tools providing model and data exploration, assessment interfaces and libraries for understanding AI systems. Enables developers to develop and monitor AI more responsibly with better data-driven actions. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/responsible-ai-toolbox?style=social)
 - [Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit) - Security and compliance toolkit for autonomous agents with policy enforcement, zero-trust identity, and sandboxed execution to reduce operational risk. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/microsoft/agent-governance-toolkit?style=social)
 - [Orca AI Incident Archive](https://github.com/Continuum-AI-Corp/Orca-AI-Incident-Archive) - Open database of real-world AI agent security incidents, with each sourced record flagged for confirmed harm, AI involvement and kind, plus JSON/CSV exports. CC BY 4.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/Continuum-AI-Corp/Orca-AI-Incident-Archive?style=social)
+- [SlopTotal](https://github.com/pablocaeg/sloptotal) - Self-hosted AI-generated text detector that runs 23 open detectors (DeBERTa and RoBERTa classifiers, Binoculars, Fast-DetectGPT, statistical tests) on CPU and combines them into one calibrated score, with accuracy and false-positive rates published on a public benchmark. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pablocaeg/sloptotal?style=social)
 
 #### Privacy-Preserving AI
 
@@ -1381,6 +1388,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Poly Duo](https://github.com/vadimchernets/poly-duo) - iPhone Shortcut that chains the official Ask ChatGPT and Ask Claude app actions, so one model answers and the other reviews it, on the user's own accounts with no server or API keys; the Android counterpart is a separate app with its own key path and does not use the Shortcut's actions. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vadimchernets/poly-duo?style=social)
 - [youcoded.ai](https://github.com/itsdestin/youcoded) - Cross-platform AI assistant with local model support, cloud providers, a skill marketplace and document editing. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/itsdestin/youcoded?style=social)
 - [OpenSubs](https://github.com/open-subs/opensubs) - Subtitle generator that runs Whisper on-device in the browser, as a desktop app or as a browser extension for live subtitles, with SRT/VTT/ASS export, optional translation and burn-in. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/open-subs/opensubs?style=social)
+- [SwarmHub](https://github.com/conrader/swarmhub) - MIT-licensed, open-source Grok Bot alternative: a native Mac chat app that runs coding-agent CLIs (supports Claude Code, Codex, Gemini CLI and OpenCode) as persistent bots on the Mac or an SSH server, with live tool steps and handoffs between bots. ![GitHub stars](https://img.shields.io/github/stars/conrader/swarmhub?style=social)
 
 - [JoeBro](https://github.com/joexk1/JoeBro) - Local-first workspace that runs Claude Code, Codex and OpenCode sessions as live chats beside your own Ollama, LM Studio or API-key models, with shared memory over MCP, no account and no telemetry. Native on macOS (SwiftUI) and, as [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop), on Windows and Linux (Rust). GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=social)
 - [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Cross-platform desktop AI coworker workspace for Windows and macOS with a built-in browser, permission-based desktop automation, an approvals inbox before external actions, and support for Claude, Codex, Google Antigravity, or bundled OpenCode free models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
@@ -1419,6 +1427,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Atlas](https://github.com/pacifio/atlas) - Local-first agentic development environment and source-control system that connects Git commits with agent sessions, tool calls, reasoning traces, and shared memory. ![GitHub stars](https://img.shields.io/github/stars/pacifio/atlas?style=social)
 - [Volt](https://github.com/LeulAria/VOLT) - AI code editor built on VS Code (Code - OSS) that runs Claude Code, Codex, OpenCode and Kimi over ACP, with hunk-level keep/undo of agent edits and a Git checkpoint every turn. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/LeulAria/VOLT?style=social)
 - [Vibld](https://github.com/vibld/vibld) - Open-source AI app builder that turns a plain-English description into a React, TypeScript, and Vite repo you can self-host or publish to GitHub, Cloudflare, or Docker. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/vibld/vibld?style=social)
+- [Codeman](https://github.com/Ark0N/Codeman) - Self-hosted dashboard for coding-agent CLIs in persistent tmux sessions, with browser-based terminals, input alerts and optional project containers. ![GitHub stars](https://img.shields.io/github/stars/Ark0N/Codeman?style=social)
 
 #### AI Coding Assistants (open-source)
 
@@ -1436,6 +1445,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Open Code Review](https://github.com/alibaba/open-code-review) - AI-powered code review CLI tool combining deterministic analysis pipelines with LLM agents for precise, line-level feedback. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social)
 - [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) - Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates as status checks and posts inline fixes, using local GGUF models via llama.cpp or a hosted model API. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/dharmeshgurnani/CodeOtter?style=social)
 - [Golder](https://github.com/getan/golder) - Go-based coding agent with desktop and terminal interfaces, multiple model providers, and a workspace for the agent, shell, and browser. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/getan/golder?style=social)
+- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) - Framework of plugins, skills, and workflows for AI-assisted software development. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ai-driven-dev/framework?style=social)
 
 #### Notebooks & Interactive Computing
 
