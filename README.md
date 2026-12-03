@@ -1568,6 +1568,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [e2e](https://github.com/tester-army/e2e) - Agent-native web and mobile end-to-end testing framework that executes natural-language goals and records verified actions for replay without further model calls. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/tester-army/e2e?style=social)
 - [tokenwatt-verify](https://github.com/tokenwatt/tokenwatt-verify) - CLI that checks whether an LLM API endpoint serves the model it claims by comparing graded answers, input-token counts, refusals and latency against a reference endpoint, with a monitor mode for intermittent swaps. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/tokenwatt/tokenwatt-verify?style=social)
 - [RunLedger](https://github.com/runledger/Runledger) - CI harness for tool-using agents that records tool calls once, replays them in CI, and fails PRs on tool-order or JSON-schema contract violations, tool-call budget overruns, or baseline regressions, with JUnit and HTML reports. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/runledger/Runledger?style=social)
+- [punchtape](https://github.com/neurophant/punchtape) - External state machine that runs the declared checks of an AI coding agent's work itself and records a checksummed finish in a local task journal only when all of them pass. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/neurophant/punchtape?style=social)
 
 #### Prompt Engineering & Management
 
