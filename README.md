@@ -1443,6 +1443,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Open Code Review](https://github.com/alibaba/open-code-review) - AI-powered code review CLI tool combining deterministic analysis pipelines with LLM agents for precise, line-level feedback. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social)
 - [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) - Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates as status checks and posts inline fixes, using local GGUF models via llama.cpp or a hosted model API. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/dharmeshgurnani/CodeOtter?style=social)
 - [Golder](https://github.com/getan/golder) - Go-based coding agent with desktop and terminal interfaces, multiple model providers, and a workspace for the agent, shell, and browser. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/getan/golder?style=social)
+- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) - Framework of plugins, skills, and workflows for AI-assisted software development. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ai-driven-dev/framework?style=social)
 
 #### Notebooks & Interactive Computing
 
