@@ -1391,7 +1391,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SwarmHub](https://github.com/conrader/swarmhub) - MIT-licensed, open-source Grok Bot alternative: a native Mac chat app that runs coding-agent CLIs (supports Claude Code, Codex, Gemini CLI and OpenCode) as persistent bots on the Mac or an SSH server, with live tool steps and handoffs between bots. ![GitHub stars](https://img.shields.io/github/stars/conrader/swarmhub?style=social)
 
 - [JoeBro](https://github.com/joexk1/JoeBro) - Local-first workspace that runs Claude Code, Codex and OpenCode sessions as live chats beside your own Ollama, LM Studio or API-key models, with shared memory over MCP, no account and no telemetry. Native on macOS (SwiftUI) and, as [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop), on Windows and Linux (Rust). GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=social)
-- [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Cross-platform desktop AI coworker workspace for Windows and macOS with a built-in browser, permission-based desktop automation, an approvals inbox before external actions, and support for Claude, Codex, Google Antigravity, or bundled OpenCode free models. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
+- [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Windows desktop AI coworker workspace with a built-in browser, permission-based desktop automation, and approvals for external actions. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
 
 #### Agent & Voice Infrastructure
 
