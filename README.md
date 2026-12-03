@@ -1065,6 +1065,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SWE-rebench (Nebius)](https://huggingface.co/datasets/nebius/SWE-rebench) - Continuously updated benchmark with 21,000+ real-world SWE tasks for evaluating agentic LLMs. Decontaminated, mined from GitHub.
 - [PinchBench](https://github.com/pinchbench/skill) - Benchmarking system for evaluating LLM models as OpenClaw coding agents. Built with Rust by the kilo.ai team. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/pinchbench/skill?style=social)
 - [ImageBench V1](https://imagebench.ai/imagebench-v1) - Prompt-adherence leaderboard for text-to-image models. Same prompts run across 60+ frontier models (Flux 2 Max, Nano Banana Pro, Seedream V4, Reve 2.1, Imagen 4 Ultra, Qwen Image 2.0 Pro) and judged by a VLM panel. [Public methodology](https://imagebench.ai/imagebench-v1/methodology), [head-to-head compare pages](https://imagebench.ai/imagebench-v1/compare), and the full [prompt+judgment dataset on Hugging Face](https://huggingface.co/datasets/dh7/imagebench) (CC0).
+- [Word Spies LLM benchmark](https://huggingface.co/datasets/daluan/word-spies-llm-benchmark) - 904 games of a team word-association game played entirely by LLMs, with each clue's intended targets, stated reasoning and grade, every guess, and the win-probability curve. CC BY 4.0; live ratings and replays at [wordspies.com/arena](https://wordspies.com/arena).
 
 
 - [Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor) - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys. ![GitHub stars](https://img.shields.io/github/stars/molly554/whiteboard-ai-tutor?style=social)
@@ -1392,6 +1393,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [SwarmHub](https://github.com/conrader/swarmhub) - MIT-licensed, open-source Grok Bot alternative: a native Mac chat app that runs coding-agent CLIs (supports Claude Code, Codex, Gemini CLI and OpenCode) as persistent bots on the Mac or an SSH server, with live tool steps and handoffs between bots. ![GitHub stars](https://img.shields.io/github/stars/conrader/swarmhub?style=social)
 
 - [JoeBro](https://github.com/joexk1/JoeBro) - Local-first workspace that runs Claude Code, Codex and OpenCode sessions as live chats beside your own Ollama, LM Studio or API-key models, with shared memory over MCP, no account and no telemetry. Native on macOS (SwiftUI) and, as [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop), on Windows and Linux (Rust). GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=social)
+- [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Windows desktop AI coworker workspace with a built-in browser, permission-based desktop automation, and approvals for external actions. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
 
 #### Agent & Voice Infrastructure
 
@@ -1445,6 +1447,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Open Code Review](https://github.com/alibaba/open-code-review) - AI-powered code review CLI tool combining deterministic analysis pipelines with LLM agents for precise, line-level feedback. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/alibaba/open-code-review?style=social)
 - [CodeOtter](https://github.com/dharmeshgurnani/CodeOtter) - Self-hosted AI pull request reviewer for GitHub, Forgejo and Gitea that scores PRs, enforces merge gates as status checks and posts inline fixes, using local GGUF models via llama.cpp or a hosted model API. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/dharmeshgurnani/CodeOtter?style=social)
 - [Golder](https://github.com/getan/golder) - Go-based coding agent with desktop and terminal interfaces, multiple model providers, and a workspace for the agent, shell, and browser. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/getan/golder?style=social)
+- [AI-Driven Dev](https://github.com/ai-driven-dev/framework) - Framework of plugins, skills, and workflows for AI-assisted software development. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/ai-driven-dev/framework?style=social)
 
 #### Notebooks & Interactive Computing
 
