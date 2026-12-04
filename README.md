@@ -1381,6 +1381,7 @@ Good entries should have a clear reason to exist. They should help people build,
 
 - [JoeBro](https://github.com/joexk1/JoeBro) - Local-first workspace that runs Claude Code, Codex and OpenCode sessions as live chats beside your own Ollama, LM Studio or API-key models, with shared memory over MCP, no account and no telemetry. Native on macOS (SwiftUI) and, as [JoeBro Desktop](https://github.com/joexk1/JoeBro-Desktop), on Windows and Linux (Rust). GPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/joexk1/JoeBro?style=social)
 - [Sahkarmi](https://github.com/ganguydhrubo/Sahkarmi) - Windows desktop AI coworker workspace with a built-in browser, permission-based desktop automation, and approvals for external actions. Apache-2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/ganguydhrubo/Sahkarmi?style=social)
+- [Knovum](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/madebyzan/knovum?style=social)
 
 #### Agent & Voice Infrastructure
 
