@@ -8,12 +8,12 @@
 
 Briefly explain what the project helps people build, study, run, evaluate, or understand.
 
-## Quality signals
+## Eligibility evidence
 
-- License:
-- Maintenance status:
-- Documentation/examples:
-- Distinction from similar projects:
+- OSI-approved license link:
+- Dated link to a usable public release, package, or runnable commit at least 30 days old:
+- At least 25 GitHub stars or a link showing independent downstream use:
+- Install or run instructions in a public, unarchived repository:
 
 ---
 
