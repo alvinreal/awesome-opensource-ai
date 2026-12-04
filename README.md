@@ -476,6 +476,7 @@ Good entries should have a clear reason to exist. They should help people build,
 - [Agent Skills](https://github.com/agentskills/agentskills) - Standardized specification and document format for bundling and progressively loading AI agent capabilities, instructions, scripts, and resources. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/agentskills/agentskills?style=social)
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) - A Python framework for building Model Context Protocol (MCP) servers and clients with automatic schema generation and validation. Apache 2.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/PrefectHQ/fastmcp?style=social)
 - [Speakeasy Control Plane](https://github.com/speakeasy-api/gram) - MCP gateway and control plane that gives teams role-based access to MCP servers, skills, and assistants, with OAuth 2.1, IdP-synced permissions, policy enforcement, and searchable logs of tool calls. AGPL-3.0 licensed. ![GitHub stars](https://img.shields.io/github/stars/speakeasy-api/gram?style=social)
+- [TrustMesh](https://github.com/truongnguyen217011-ai/trustmesh-agentic-web) - Zero-dependency ESM and Node.js CLI conformance validator for Worldwide Agentic Web MVP Profile 0.3, paired with a dual-site browser-local reference runtime enforcing closed peer policies and deny-by-default data isolation. MIT licensed. ![GitHub stars](https://img.shields.io/github/stars/truongnguyen217011-ai/trustmesh-agentic-web?style=social)
 
 #### Agent Context, Memory & Knowledge
 
